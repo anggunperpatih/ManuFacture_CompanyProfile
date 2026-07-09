@@ -12,6 +12,10 @@
   --amber: #f4a62a;
   --green: #1f9d70;
   --danger: #d94b4b;
+  --red: #9f1f22;
+  --ivory: #f5f1ea;
+  --linen: #e8ded1;
+  --walnut: #6f503d;
   --shadow: 0 24px 80px rgba(16, 35, 63, .14);
   --radius: 8px;
   --max: 1180px;
@@ -31,6 +35,10 @@
   --cyan: #54d6de;
   --amber: #ffd37a;
   --green: #65d6a7;
+  --red: #c84b4e;
+  --ivory: #12100d;
+  --linen: #2a241d;
+  --walnut: #b79575;
   --shadow: 0 24px 80px rgba(0, 0, 0, .35);
 }
 .u-gap-1{--gap:1px}

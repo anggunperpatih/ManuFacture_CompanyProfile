@@ -4,8 +4,10 @@
   .site-nav.is-open { display: flex; }
   .site-nav a, .mega-trigger, .theme-toggle { justify-content: flex-start; }
   .mega-menu { position: fixed; top: calc(var(--header) + 268px); grid-template-columns: 1fr; max-height: calc(100svh - var(--header) - 300px); overflow: auto; }
-  .card-grid, .timeline, .news-grid, .gallery-grid, .topic-grid { grid-template-columns: repeat(2, 1fr); }
-  .split-grid, .two-col, .cta-grid, .contact-grid, .finder-grid { grid-template-columns: 1fr; }
+  .card-grid, .timeline, .news-grid, .gallery-grid, .topic-grid, .collection-grid, .series-grid { grid-template-columns: repeat(2, 1fr); }
+  .split-grid, .two-col, .cta-grid, .contact-grid, .finder-grid, .editorial-grid, .customize-grid { grid-template-columns: 1fr; }
+  .swatch-board { grid-template-columns: repeat(2, 1fr); }
+  .showroom-strip { grid-template-columns: repeat(2, 1fr); }
   .finder-form { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: repeat(2, 1fr); }
 }
@@ -16,12 +18,19 @@
   .brand small { display: none; }
   .brand-mark { width: 40px; height: 40px; }
   .utility-bar { display: none; }
+  .furniture-hero { min-height: 82svh; align-items: end; }
+  .furniture-hero-copy { width: calc(100% - 28px); margin: 0 auto 24px; padding: 24px; }
+  .furniture-hero-copy h1 { font-size: clamp(2.35rem, 13vw, 3.8rem); }
+  .furniture-dots { left: 24px; right: auto; bottom: 8px; }
+  .showroom-strip { grid-template-columns: 1fr; }
+  .showroom-strip a { min-height: 58px; }
   h1 { font-size: clamp(2.65rem, 14vw, 4rem); }
   h2 { font-size: clamp(1.85rem, 9vw, 3rem); }
   .hero-content { padding: 64px 0; }
   .product-finder { margin-top: 0; padding: 20px 0 0; }
   .finder-grid { padding: 20px; }
-  .stats-strip, .card-grid, .timeline, .news-grid, .gallery-grid, .topic-grid, .footer-grid { grid-template-columns: 1fr; }
+  .stats-strip, .card-grid, .timeline, .news-grid, .gallery-grid, .topic-grid, .collection-grid, .series-grid, .swatch-board, .footer-grid { grid-template-columns: 1fr; }
+  .collection-card { min-height: 390px; }
   .stat { border-right: 0; border-bottom: 1px solid rgba(255,255,255,.13); }
   .footer-bottom { flex-direction: column; }
   .floating-wa, .back-to-top { right: 16px; width: 48px; height: 48px; }
