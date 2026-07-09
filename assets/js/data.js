@@ -1,64 +1,64 @@
-window.ManufacturePro = {
+window.FurniCraftPro = {
   "products": [
     [
-      "Precision Metal Parts",
-      "Laser-cut, CNC-machined, and formed components with controlled tolerance and clean finishing."
+      "Office Furniture",
+      "Workstations, executive desks, meeting tables, storage cabinets, partitions, and ergonomic office systems."
     ],
     [
-      "OEM Assemblies",
-      "Sub-assemblies and complete mechanical modules supported by incoming, in-process, and final checks."
+      "Hotel Furniture",
+      "Guest room casegoods, headboards, wardrobes, vanities, lobby furniture, and fit-out furniture packages."
     ],
     [
-      "Industrial Enclosures",
-      "Electrical and machine enclosures with powder coating, gasketed doors, and custom mounting."
+      "School Furniture",
+      "Student desks, classroom chairs, library tables, laboratory furniture, lockers, and durable learning spaces."
     ],
     [
-      "Tooling & Fixtures",
-      "Production jigs, welding fixtures, checking gauges, and repeatable fixtures for mass production."
+      "Kitchen Set",
+      "Modular kitchen cabinets, islands, wall units, countertops, hardware integration, and installation-ready sets."
     ],
     [
-      "Sheet Metal Fabrication",
-      "Cutting, punching, bending, welding, coating, and packing under one managed production flow."
+      "Custom Furniture",
+      "Made-to-order furniture for architects, contractors, developers, retail spaces, and special interior projects."
     ],
     [
-      "Custom Manufacturing",
-      "Flexible engineering support for prototypes, pilot lots, and stable long-term production programs."
+      "Loose & Built-in Furniture",
+      "A complete production flow for panel furniture, solid wood accents, upholstery coordination, and packing."
     ]
   ],
   "industries": [
     [
-      "Automotive",
-      "Bracketry, machine guards, chassis-related parts, welded structures, and production tooling."
+      "Corporate Office",
+      "Furniture programs for headquarters, coworking spaces, banks, government offices, and branch rollouts."
     ],
     [
-      "Electronics",
-      "Precision housings, racks, clean mechanical parts, and anti-static packing workflows."
+      "Hospitality",
+      "Hotel room furniture, lobby features, restaurant seating, serviced apartments, and resort fit-out packages."
     ],
     [
-      "Energy",
-      "Panel structures, battery cabinets, turbine support parts, and corrosion-resistant components."
+      "Education",
+      "School, campus, training center, library, and laboratory furniture designed for daily intensive use."
     ],
     [
-      "Infrastructure",
-      "Heavy-duty fabricated products, site-ready assemblies, and weather-protected metal systems."
+      "Residential Projects",
+      "Kitchen sets, wardrobes, TV panels, vanities, and custom built-in furniture for developers."
     ],
     [
-      "Food Processing",
-      "Stainless process supports, guarded mechanisms, and washable production accessories."
+      "Retail & Commercial",
+      "Display units, counters, shelving, back-office furniture, and branded commercial interior elements."
     ],
     [
-      "Mining & Heavy Equipment",
-      "Wear-resistant parts, robust welded structures, and field-serviceable replacement modules."
+      "Custom Interior Contractors",
+      "Production support for architects and contractors that need repeatable drawings, samples, and delivery."
     ]
   ],
   "machinery": [
-    "Fiber laser cutting line",
-    "CNC press brake cells",
-    "Robotic welding station",
-    "Powder coating tunnel",
-    "CMM inspection room",
-    "CNC milling center",
-    "Assembly conveyor",
+    "CNC panel saw and nesting router",
+    "Edge banding production line",
+    "Boring and drilling station",
+    "Sanding and surface preparation",
+    "Spray booth and finishing room",
+    "Hardware fitting and assembly line",
+    "Packing and labeling area",
     "Material traceability system"
   ],
   "metrics": [
@@ -71,12 +71,12 @@ window.ManufacturePro = {
       "Skilled People"
     ],
     [
-      "36K",
-      "Monthly Capacity"
+      "18K",
+      "Furniture Units / Month"
     ],
     [
       "14",
-      "Export Markets"
+      "Project Markets"
     ]
   ]
 };
